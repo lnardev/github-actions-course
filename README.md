@@ -4,7 +4,7 @@ Plataforma de aprendizaje interactiva en español para dominar **GitHub Actions*
 
 ---
 
-## Contenido del curso
+## Contenido del curso 
 
 | # | Módulo | Temas |
 |---|--------|-------|
